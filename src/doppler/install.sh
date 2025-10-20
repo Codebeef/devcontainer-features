@@ -30,7 +30,7 @@ check_packages() {
 apt_get_update
 check_packages apt-transport-https ca-certificates curl gnupg
 
-# Add Doppler's GPG key
+# Add Doppler's GPG key without apt-key (deprecated)
 curl -sLf --retry 3 --tlsv1.2 --proto "=https" 'https://packages.doppler.com/public/cli/gpg.DE2A7741A397C129.key' | sudo gpg --dearmor -o /usr/share/keyrings/doppler-archive-keyring.gpg
 
 # Add Doppler's apt repo
