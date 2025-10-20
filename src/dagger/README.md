@@ -7,7 +7,7 @@ A feature to install Dagger
 
 ```json
 "features": {
-    "ghcr.io/metcalfc/devcontainer-features/dagger:0": {}
+    "ghcr.io/Codebeef/devcontainer-features/dagger:0": {}
 }
 ```
 
@@ -23,4 +23,4 @@ A feature to install Dagger
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/metcalfc/devcontainer-features/blob/main/src/dagger/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/Codebeef/devcontainer-features/blob/main/src/dagger/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

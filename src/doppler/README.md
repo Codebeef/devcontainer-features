@@ -7,7 +7,7 @@ A feature to install doppler
 
 ```json
 "features": {
-    "ghcr.io/metcalfc/devcontainer-features/doppler:0": {}
+    "ghcr.io/Codebeef/devcontainer-features/doppler:0": {}
 }
 ```
 
@@ -21,4 +21,4 @@ A feature to install doppler
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/metcalfc/devcontainer-features/blob/main/src/doppler/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/Codebeef/devcontainer-features/blob/main/src/doppler/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
